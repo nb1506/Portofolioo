@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muhammad Nabil Bassalam — Network &amp; Cyber Security</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav-row">
+      <a href="#top" class="brand">
+        <span class="brand-box">NB</span>
+        <span>billzz</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navigasi utama">
+        <a class="nav-link" href="#profil">01.Profil</a>
+        <a class="nav-link" href="#keahlian">02.Keahlian</a>
+        <a class="nav-link" href="#proyek">03.Proyek</a>
+        <a class="nav-link" href="#sertifikat">04.Sertifikat</a>
+        <a class="nav-link" href="#kontak">05.Kontak</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" type="button" class="btn btn-sm" aria-label="Ganti tema">Light</button>
+        <button id="menu-toggle" type="button" class="btn btn-sm menu-toggle" aria-label="Buka menu">Menu</button>
+      </div>
+    </div>
+
+    <div id="mobile-drawer" class="mobile-drawer" aria-label="Navigasi mobile">
+      <a href="#profil">01.Profil</a>
+      <a href="#keahlian">02.Keahlian</a>
+      <a href="#proyek">03.Proyek</a>
+      <a href="#sertifikat">04.Sertifikat</a>
+      <a href="#kontak">05.Kontak</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <div class="eyebrow">
+              <span class="eyebrow-dot"></span>
+              <span>Network &amp; Cyber Security · Makassar, ID</span>
+            </div>
+            <h1 class="hero-title">
+              Muhammad Nabil<br />
+              <span class="dim">Bassalam.</span>
+            </h1>
+            <p class="hero-lead">
+              Mahasiswa Teknik Informatika di Universitas Muslim Indonesia yang mendalami konfigurasi jaringan, pengujian penetrasi, analisis kerentanan, dan otomatisasi keamanan menggunakan Python serta Kali Linux.
+            </p>
+            <div class="hero-actions">
+              <a href="#sertifikat" class="btn btn-solid">Lihat 8 Sertifikat →</a>
+              <a href="https://github.com/Nabill15" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" class="btn">GitHub</a>
+              <a href="https://www.linkedin.com/in/muhammad-nabil-bassalam-1b4543411/" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" class="btn">LinkedIn</a>
+            </div>
+          </div>
+
+          <!-- Interactive Shell Card -->
+          <div class="terminal" aria-label="Terminal profil interaktif">
+            <div class="term-bar">
+              <span class="term-dots"><i></i><i></i><i></i></span>
+              <span>billzz@lab: ~</span>
+              <span>read-only</span>
+            </div>
+            <div class="term-body">
+              <div class="term-cmd-line">
+                <span class="term-prompt">$</span><span id="term-active-cmd">whoami</span>
+              </div>
+              <pre id="term-output" class="term-output"></pre>
+            </div>
+            <div class="term-cmds" role="group" aria-label="Perintah cepat terminal">
+              <button type="button" class="term-chip active" data-cmd="whoami">whoami</button>
+              <button type="button" class="term-chip" data-cmd="csirt">csirt --info</button>
+              <button type="button" class="term-chip" data-cmd="stack">ls stack/</button>
+              <button type="button" class="term-chip" data-cmd="certs">certs --list</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="kpi-strip">
+          <div class="kpi-cell">
+            <div class="kpi-num">08</div>
+            <div class="kpi-label">Sertifikat asli terverifikasi</div>
+          </div>
+          <div class="kpi-cell">
+            <div class="kpi-num">05</div>
+            <div class="kpi-label">Repositori publik GitHub</div>
+          </div>
+          <div class="kpi-cell">
+            <div class="kpi-num">03</div>
+            <div class="kpi-label">Komunitas teknologi aktif</div>
+          </div>
+          <div class="kpi-cell">
+            <div class="kpi-num">01</div>
+            <div class="kpi-label">Apresiasi Wonosobokab-CSIRT</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 Profil -->
+    <section id="profil" class="section">
+      <div class="container">
+        <div class="sec-head reveal">
+          <div>
+            <div class="sec-idx">01 / Profil</div>
+            <h2 class="sec-title">Fokus &amp; Pencapaian</h2>
+          </div>
+          <p class="sec-desc">Ringkasan latar belakang akademik, area eksplorasi, dan pelaporan kerentanan yang tercatat resmi.</p>
+        </div>
+
+        <div class="bento-grid">
+          <article class="panel span-7 reveal">
+            <div class="panel-label">
+              <span>Tentang</span>
+              <span>README.md</span>
+            </div>
+            <h3>Belajar jaringan &amp; keamanan dari praktik langsung</h3>
+            <p>
+              Saya fokus memahami cara kerja jaringan komputer, menganalisis celah keamanan, serta membangun alat bantu sederhana berbasis Python.
+            </p>
+            <p>
+              Eksplorasi harian meliputi simulasi topologi dengan Cisco Packet Tracer, latihan pengujian penetrasi di Kali Linux, dan penguatan dasar administrasi Linux.
+            </p>
+            <div class="tag-row">
+              <span class="tag">Computer Networking</span>
+              <span class="tag">Vulnerability Assessment</span>
+              <span class="tag">Penetration Testing</span>
+              <span class="tag">Python Automation</span>
+            </div>
+          </article>
+
+          <article class="panel panel-accent span-5 reveal">
+            <div class="panel-label">
+              <span>Pengakuan Resmi</span>
+              <span class="tag-green tag">Verified</span>
+            </div>
+            <h3>Wonosobokab-CSIRT</h3>
+            <p>
+              Sertifikat Penghargaan dari Dinas Komunikasi dan Informatika Kabupaten Wonosobo atas penemuan dan pelaporan kerentanan pada <code>billing.wonosobokab.go.id</code>.
+            </p>
+            <p class="mono" style="font-size:11px;color:var(--text-faint);margin-top:12px;">
+              NO: 500.12.10/0016/DISKOMINFO/2026<br />
+              Wonosobo, 05 November 2026
+            </p>
+          </article>
+
+          <article class="panel span-6 reveal">
+            <div class="panel-label">
+              <span>Pendidikan</span>
+              <span>2024 – Sekarang</span>
+            </div>
+            <h3>Universitas Muslim Indonesia Makassar</h3>
+            <p>S1 Teknik Informatika (<em>Bachelor's Degree, Informatics Engineering</em>)</p>
+          </article>
+
+          <article class="panel span-6 reveal">
+            <div class="panel-label">
+              <span>Komunitas Aktif</span>
+              <span>3 Organisasi</span>
+            </div>
+            <div class="community-row">
+              <span>Novo Club by Paragon Corp</span>
+              <span class="community-date">Feb 2026 – skrg</span>
+            </div>
+            <div class="community-row">
+              <span>GDSC Universitas Muslim Indonesia</span>
+              <span class="community-date">Jan 2026 – skrg</span>
+            </div>
+            <div class="community-row">
+              <span>GDGoC Hasanuddin University</span>
+              <span class="community-date">Oct 2025 – skrg</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 Keahlian -->
+    <section id="keahlian" class="section">
+      <div class="container">
+        <div class="sec-head reveal">
+          <div>
+            <div class="sec-idx">02 / Stack</div>
+            <h2 class="sec-title">Perangkat &amp; Kompetensi</h2>
+          </div>
+          <p class="sec-desc">Alat utama yang digunakan untuk belajar jaringan, keamanan siber, dan pengembangan kode.</p>
+        </div>
+
+        <div class="spec-grid">
+          <article class="panel reveal">
+            <div class="panel-label"><span>01</span><span>Scripting</span></div>
+            <h3>Python</h3>
+            <p>Otomatisasi tugas, skrip utilitas, dan pengembangan proyek keamanan.</p>
+          </article>
+          <article class="panel reveal">
+            <div class="panel-label"><span>02</span><span>Simulation</span></div>
+            <h3>Cisco Packet Tracer</h3>
+            <p>Desain topologi, konfigurasi perangkat jaringan, dan simulasi routing.</p>
+          </article>
+          <article class="panel reveal">
+            <div class="panel-label"><span>03</span><span>Security Lab</span></div>
+            <h3>Kali Linux</h3>
+            <p>Pengujian penetrasi, reconnaissance, dan analisis kerentanan sistem.</p>
+          </article>
+          <article class="panel reveal">
+            <div class="panel-label"><span>04</span><span>Workspace</span></div>
+            <h3>Visual Studio Code</h3>
+            <p>Editor utama untuk pengembangan kode dan pengelolaan repositori.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 Proyek -->
+    <section id="proyek" class="section">
+      <div class="container">
+        <div class="sec-head reveal">
+          <div>
+            <div class="sec-idx">03 / Kode</div>
+            <h2 class="sec-title">Repositori Publik GitHub</h2>
+          </div>
+          <p class="sec-desc">Daftar langsung dari github.com/Nabill15 tanpa deskripsi fiktif.</p>
+        </div>
+
+        <div class="repo-toolbar reveal">
+          <div id="repo-filters" class="filter-group" aria-label="Filter bahasa pemrograman"></div>
+          <input id="repo-search" type="text" class="search-input" maxlength="60" autocomplete="off" placeholder="Cari repositori..." aria-label="Cari repositori" />
+        </div>
+
+        <div id="repo-cards" class="repo-cards reveal"></div>
+        <p id="repo-empty" class="mono hidden" style="color:var(--text-faint);font-size:13px;padding:24px 0;">Tidak ada repositori yang cocok.</p>
+      </div>
+    </section>
+
+    <!-- 04 Sertifikat -->
+    <section id="sertifikat" class="section">
+      <div class="container">
+        <div class="sec-head reveal">
+          <div>
+            <div class="sec-idx">04 / Kredensial</div>
+            <h2 class="sec-title">8 Sertifikat Asli</h2>
+          </div>
+          <p class="sec-desc">Klik sertifikat mana pun untuk membuka pratinjau penuh. Gunakan panah kiri/kanan keyboard untuk berpindah.</p>
+        </div>
+
+        <div id="cert-grid" class="cert-grid"></div>
+      </div>
+    </section>
+
+    <!-- 05 Kontak -->
+    <section id="kontak" class="section">
+      <div class="container">
+        <div class="sec-head reveal">
+          <div>
+            <div class="sec-idx">05 / Kontak</div>
+            <h2 class="sec-title">Terhubung</h2>
+          </div>
+          <p class="sec-desc">Diskusi seputar jaringan komputer, keamanan siber, atau kolaborasi proyek.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="link-list reveal">
+            <div class="link-card">
+              <div>
+                <div class="link-card-title">GitHub</div>
+                <div class="link-card-sub">github.com/Nabill15</div>
+              </div>
+              <div style="display:flex;gap:10px;align-items:center;">
+                <button type="button" class="text-action copy-btn" data-copy="https://github.com/Nabill15">Salin</button>
+                <a class="btn btn-sm" href="https://github.com/Nabill15" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">Buka →</a>
+              </div>
+            </div>
+            <div class="link-card">
+              <div>
+                <div class="link-card-title">LinkedIn</div>
+                <div class="link-card-sub">muhammad-nabil-bassalam</div>
+              </div>
+              <div style="display:flex;gap:10px;align-items:center;">
+                <button type="button" class="text-action copy-btn" data-copy="https://www.linkedin.com/in/muhammad-nabil-bassalam-1b4543411/">Salin</button>
+                <a class="btn btn-sm" href="https://www.linkedin.com/in/muhammad-nabil-bassalam-1b4543411/" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">Buka →</a>
+              </div>
+            </div>
+            <div class="link-card">
+              <div>
+                <div class="link-card-title">Email</div>
+                <div class="link-card-sub">muhammadnabilbassalam@gmail.com</div>
+              </div>
+              <div style="display:flex;gap:10px;align-items:center;">
+                <button type="button" class="text-action copy-btn" data-copy="muhammadnabilbassalam@gmail.com">Salin</button>
+                <a class="btn btn-sm" href="mailto:muhammadnabilbassalam@gmail.com">Kirim →</a>
+              </div>
+            </div>
+            <div class="link-card">
+              <div>
+                <div class="link-card-title">Lokasi</div>
+                <div class="link-card-sub">Makassar, Sulawesi Selatan, Indonesia</div>
+              </div>
+              <span class="mono" style="font-size:11px;color:var(--text-faint);">WITA</span>
+            </div>
+          </div>
+
+          <form id="contact-form" class="panel draft-form reveal">
+            <!-- Honeypot anti-spam -->
+            <div class="hp-field" aria-hidden="true">
+              <label for="sender-website">Website</label>
+              <input id="sender-website" name="_honey" type="text" tabindex="-1" autocomplete="off" />
+            </div>
+            <div class="field-row">
+              <div>
+                <label class="field-label" for="sender-name">Nama</label>
+                <input id="sender-name" name="name" type="text" class="field-input" required maxlength="80" autocomplete="name" placeholder="Nama Anda" />
+              </div>
+              <div>
+                <label class="field-label" for="sender-email">Email Pengirim</label>
+                <input id="sender-email" name="email" type="email" class="field-input" required maxlength="120" autocomplete="email" placeholder="nama@email.com" />
+              </div>
+            </div>
+            <div>
+              <label class="field-label" for="sender-topic">Topik</label>
+              <select id="sender-topic" name="topic" class="field-select">
+                <option value="Kolaborasi Proyek">Kolaborasi Proyek</option>
+                <option value="Diskusi Keamanan Siber">Diskusi Keamanan Siber</option>
+                <option value="Komunitas & Acara">Komunitas &amp; Acara</option>
+                <option value="Lainnya">Lainnya</option>
+              </select>
+            </div>
+            <div>
+              <label class="field-label" for="sender-message">Pesan</label>
+              <textarea id="sender-message" name="message" rows="3" class="field-textarea" required maxlength="1500" placeholder="Tulis pesan Anda..."></textarea>
+            </div>
+            <div id="form-status" class="form-status hidden" role="status" aria-live="polite"></div>
+            <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;">
+              <button id="contact-submit-btn" type="submit" class="btn btn-solid">Kirim ke Email →</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <span>Muhammad Nabil Bassalam · Makassar, ID</span>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div id="cert-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-box">
+      <div class="modal-head">
+        <div>
+          <div id="modal-issuer" class="modal-issuer"></div>
+          <h3 id="modal-title" class="modal-title"></h3>
+        </div>
+        <div class="modal-nav">
+          <button id="modal-prev" type="button" class="btn btn-sm" aria-label="Sertifikat sebelumnya">←</button>
+          <span id="modal-counter" class="mono" style="font-size:11px;color:var(--text-faint);"></span>
+          <button id="modal-next" type="button" class="btn btn-sm" aria-label="Sertifikat berikutnya">→</button>
+          <button id="modal-close" type="button" class="btn btn-sm">Tutup</button>
+        </div>
+      </div>
+      <div class="modal-img-wrap">
+        <img id="modal-img" class="modal-img" src="" alt="" />
+      </div>
+      <p id="modal-desc" class="modal-desc"></p>
+      <div class="modal-foot">
+        <span id="modal-meta"></span>
+        <div style="display:flex;gap:12px;align-items:center;">
+          <button id="modal-copy-id" type="button" class="text-action">Salin ID</button>
+          <a id="modal-verify" href="#" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" class="btn btn-solid btn-sm hidden">Verifikasi Resmi →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
