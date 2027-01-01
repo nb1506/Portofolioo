@@ -27,7 +27,8 @@
       '05. RedLimit Academy  — Pentester Batch #17 (Oct 2026)\n' +
       '06. IBM SkillsBuild   — Cybersecurity Fundamentals\n' +
       '07. NVIDIA            — Fundamentals of Deep Learning\n' +
-      '08. Merdeka Siber     — Bug Hunting Webinar'
+      '08. Merdeka Siber     — Bug Hunting Webinar\n' +
+      '09. BSSN              — Apresiasi Program Identifikasi Kerentanan (VVIP Program 2026)'
   };
 
   const REPOS = [
@@ -35,10 +36,21 @@
     { name: 'Absen.io', language: 'JavaScript', stars: 1, updated: '26 Jul', url: 'https://github.com/Nabill15/Absen.io' },
     { name: 'Landing-Page_ICLabs', language: 'CSS', stars: 1, updated: '24 Jul', url: 'https://github.com/Nabill15/Landing-Page_ICLabs' },
     { name: 'Tubes-Asisten-Lab', language: 'Blade', stars: 0, updated: '21 Jun', url: 'https://github.com/Nabill15/Tubes-Asisten-Lab' },
-    { name: 'Nabill15', language: 'Markdown', stars: 1, updated: '16 Jul', url: 'https://github.com/Nabill15/Nabill15' }
+    { name: 'Nabill15', language: 'Markdown', stars: 1, updated: '16 Jul', url: 'https://github.com/Nabill15/Nabill15' },
+    { name: 'PhishGuard', language: 'Python', stars: 1, updated: '16 Jul', url: 'https://github.com/Nabill15/PhishGuard'}
   ];
-
+ 
   const CERTS = [
+    {
+      id: 'bssn',
+      title: 'Sertifikat Apresiasi — Program Identifikasi Kerentanan (VVIP Program 2026)',
+      issuer: 'Badan Siber dan Sandi Negara (BSSN)',
+      period: '28 Des 2026',
+      credentialId: 'SERT.18627/BSSN/D2/OS.01.02/11/2026',
+      verifyUrl: '',
+      description: 'Apresiasi partisipasi atas kontribusi penyampaian 2 laporan dengan total 2 poin dalam Program Identifikasi Kerentanan – VVIP Program BSSN Tahun 2026.',
+      img: './assets/certs/bssn.png'
+    },
     {
       id: 'wonosobokab-csirt',
       title: 'Sertifikat Penghargaan',
@@ -119,6 +131,7 @@
       description: 'Certificate of Appreciation sebagai peserta sharing session bersama Riski Muhammad Ivan.',
       img: './assets/certs/merdeka_siber.jpg'
     }
+    
   ];
 
   Object.freeze(TERMINAL_COMMANDS);
@@ -437,7 +450,7 @@
       btn.addEventListener('click', () => copyText(btn.dataset.copy, 'Tautan disalin'));
     });
 
-    const CONTACT_ENDPOINT = 'https://formsubmit.co/ajax/muhammadnabilbassalam@gmail.com';
+    const CONTACT_ENDPOINT = "https://formspree.io/f/xvkrdrne" , method = "POST";
     // Untuk menyembunyikan email dari source code, ganti URL di atas dengan endpoint Formspree Anda:
     // const CONTACT_ENDPOINT = 'https://formspree.io/f/ID_FORM_ANDA';
     let lastSubmitTs = 0;
@@ -481,22 +494,20 @@
       setFormStatus('Mengirim pesan ke email tujuan...', '');
 
       try {
+        const fd = new FormData();
+        fd.append('name', name);
+        fd.append('email', email);
+        fd.append('topic', topic);
+        fd.append('message', message);
+        fd.append('_subject', `[Portofolio] ${topic} — ${name}`);
+
         const res = await fetch(CONTACT_ENDPOINT, {
           method: 'POST',
           referrerPolicy: 'strict-origin-when-cross-origin',
           headers: {
-            'Content-Type': 'application/json',
             'Accept': 'application/json'
           },
-          body: JSON.stringify({
-            name,
-            email,
-            _replyto: email,
-            _subject: `[Portofolio] ${topic} — ${name}`,
-            _captcha: 'false',
-            topic,
-            message
-          })
+          body: fd
         });
 
         let data = null;
@@ -506,8 +517,8 @@
           data = null;
         }
 
-        if (!res.ok || (data && (data.success === false || data.success === 'false'))) {
-          const reason = data && data.message ? data.message : ('HTTP ' + res.status);
+        if (!res.ok) {
+          const reason = (data && (data.error || (data.errors && data.errors[0]?.message))) || ('HTTP ' + res.status);
           throw new Error(reason);
         }
 
@@ -519,11 +530,7 @@
         const reason = err && err.message ? err.message : 'Koneksi gagal';
         const fallbackBody = `Halo Nabil,\n\nSaya ${name} (${email}).\nTopik: ${topic}\n\n${message}`;
         copyText(fallbackBody, 'Gagal kirim — draf disalin');
-        if (/activat/i.test(reason)) {
-          setFormStatus('FormSubmit belum diaktivasi. Cek inbox/spam Gmail Anda untuk klik tautan "Activate Form", lalu coba kirim ulang.', 'err');
-        } else {
-          setFormStatus(`Pengiriman gagal: ${reason}. Draf pesan sudah disalin agar bisa dikirim manual.`, 'err');
-        }
+        setFormStatus(`Pengiriman gagal: ${reason}. Draf pesan sudah disalin agar bisa dikirim manual.`, 'err');
       } finally {
         submitBtn.disabled = false;
         submitBtn.textContent = 'Kirim ke Email →';
